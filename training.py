@@ -1,8 +1,6 @@
 import time
 
 import torch
-import torchvision
-import torchvision.transforms as transforms # figure out why we use different loss functions just all of this, figure out multicore jank
 import ConvNet
 
 device = torch.device("cuda")
